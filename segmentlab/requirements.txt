@@ -1,0 +1,7 @@
+# Install on the Kali (Management) machine
+flask
+matplotlib
+scapy
+
+# The Student and Outside VMs (the ones that run probe_batch.py) need scapy too:
+#   sudo apt install python3-scapy

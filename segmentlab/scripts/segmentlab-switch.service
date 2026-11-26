@@ -1,0 +1,15 @@
+# Install as /etc/systemd/system/segmentlab-switch.service, then:
+#   sudo systemctl daemon-reload
+#   sudo systemctl enable segmentlab-switch.service
+[Unit]
+Description=SegmentLab VLAN switch
+After=network-pre.target
+Before=network.target
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStart=/usr/local/sbin/switch-up.sh
+
+[Install]
+WantedBy=multi-user.target
